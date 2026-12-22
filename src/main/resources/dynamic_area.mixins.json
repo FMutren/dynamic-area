@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "top.fmutren.dynamic_area.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "top.fmutren.dynamic_area.mixin.DynamicAreaMixinPlugin",
+  "client": [
+    "AE2TerminalRowsMixin",
+    "GameRendererTopmostMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

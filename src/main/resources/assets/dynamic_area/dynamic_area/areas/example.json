@@ -1,0 +1,17 @@
+{
+  "title": {
+    "translate": "dynamic_area.example.title"
+  },
+  "subtitle": {
+    "translate": "dynamic_area.example.subtitle"
+  },
+  "icon": {
+    "item": "minecraft:clock"
+  },
+  "accent": "#5AD8FF",
+  "priority": 0,
+  "durationMs": 8000,
+  "progress": 0.65,
+  "minExpandedWidth": 190,
+  "expandedHeight": 58
+}
