@@ -131,8 +131,8 @@
 | `globalAreaDisplay` | `true` | 全局显示灵动区域：在其他界面上方继续显示并支持 HUD 点击交互（ESC 打开的暂停/设置类界面除外） |
 | `ae2CraftingIntegration` | `true` | 安装 AE2 时把携带终端时自己发起的合成任务显示到灵动领域；无服务端通道时仅拦截原版完成提醒（设置界面显示为“AE合成进度”） |
 | `backpackMusic` | `true` | 是否显示精妙背包 / Better Experience 音乐岛；关闭时移除已有音乐岛并恢复 Better Experience 自带 HUD（设置界面显示为“背包音乐”） |
-| `disablePotionMainIsland` | `false` | 禁用药水主岛：药水岛只以子岛圆形缩略样式显示，不显示主岛胶囊与时间文字（设置界面位于“样式配置 → 禁用药水主岛”） |
-| `alwaysShowPotionIslands` | `false` | 始终显示药水岛：药水岛不占用主岛/子岛队列，使用独立的右侧队列始终显示在其他岛右侧（设置界面位于“样式配置 → 始终显示药水岛”）。仅在 `disablePotionMainIsland` 为 `true` 时有效，否则读取配置时会被强制关闭 |
+| `disablePotionMainIsland` | `true` | 禁用药水主岛：药水岛只以子岛圆形缩略样式显示，不显示主岛胶囊与时间文字（设置界面位于“样式配置 → 禁用药水主岛”） |
+| `alwaysShowPotionIslands` | `true` | 始终显示药水岛：药水岛不占用主岛/子岛队列，使用独立的右侧队列始终显示在其他岛右侧（设置界面位于“样式配置 → 始终显示药水岛”）。仅在 `disablePotionMainIsland` 为 `true` 时有效，否则读取配置时会被强制关闭 |
 
 > 自动收起计时从内容出现时开始累计，展开为详细界面期间**不会收起但计时继续**：退回缩略胶囊后，若尚未满 5 秒则继续显示剩余时间；若已满 5 秒则在退回时立即收起。
 

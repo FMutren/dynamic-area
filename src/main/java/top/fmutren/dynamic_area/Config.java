@@ -114,10 +114,10 @@ public class Config {
             .define("backpackMusic", true);
     private static final ModConfigSpec.BooleanValue DISABLE_POTION_MAIN_ISLAND = BUILDER
             .comment("禁用药水主岛：药水岛永远只以子岛圆形缩略样式显示，不显示主岛胶囊与时间文字")
-            .define("disablePotionMainIsland", false);
+            .define("disablePotionMainIsland", true);
     private static final ModConfigSpec.BooleanValue ALWAYS_SHOW_POTION_ISLANDS = BUILDER
             .comment("始终显示药水岛：药水岛不占用主岛/子岛队列，使用独立的右侧队列始终显示在其他岛右侧")
-            .define("alwaysShowPotionIslands", false);
+            .define("alwaysShowPotionIslands", true);
     private static final ModConfigSpec.BooleanValue MUSIC_SWITCH_NEEDS_SELECTION = BUILDER
             .comment("音乐岛详细界面中，使用切歌按键时是否必须按住“选中岛”按键；选中岛按键未绑定时不生效")
             .define("musicSwitchNeedsSelection", true);
@@ -162,8 +162,8 @@ public class Config {
         public volatile boolean swapNavigationLogic = false;
         public volatile boolean ae2CraftingIntegration = true;
         public volatile boolean backpackMusic = true;
-        public volatile boolean disablePotionMainIsland = false;
-        public volatile boolean alwaysShowPotionIslands = false;
+        public volatile boolean disablePotionMainIsland = true;
+        public volatile boolean alwaysShowPotionIslands = true;
         public volatile boolean musicSwitchNeedsSelection = true;
         public volatile boolean ftbQuestsIntegration = true;
         public volatile boolean globalAreaDisplay = true;
